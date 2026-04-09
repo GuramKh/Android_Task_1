@@ -1,0 +1,34 @@
+<resources>
+    <string name="app_name">CarShopApp</string>
+    <string name="shop">Shop</string>
+    <string name="mercedes_benz_cls_63">Mercedes CLS 63 AMG</string>
+    <string name="_50_000">$50,000</string>
+    <string name="koenigsegg_regera">Koenigsegg Regera</string>
+    <string name="_3_000_000">$3,000,000</string>
+    <string name="todo">TODO</string>
+    <string name="porsche_911_gt3_rs">Porsche 911 GT3 RS</string>
+    <string name="_223_000">$223,000</string>
+    <string name="ferrari_enzo">Ferrari Enzo</string>
+    <string name="_4_000_000">$4,000,000</string>
+    <string name="payment">Payment</string>
+    <string name="contact_information">Contact Information</string>
+    <string name="_91987654321">+91987654321</string>
+    <string name="gmail_example_com">gmail@example.com</string>
+    <string name="item">Item</string>
+    <string name="_5_discount">5% Discount</string>
+    <string name="_10_000">$10,000</string>
+    <string name="shipping_options">Shipping Options</string>
+    <string name="standard">Standard</string>
+    <string name="free">FREE</string>
+    <string name="express">Express</string>
+    <string name="_1_700">$1,700</string>
+    <string name="delivered_on_or_before_thursday_23_april_2026">Delivered on or before Thursday, 23 April 2026</string>
+    <string name="total">Total</string>
+    <string name="_0">$0</string>
+    <string name="pay">Pay</string>
+    <string name="checkmark">✓</string>
+    <string name="done">Done!</string>
+    <string name="your_card_has_been_successfully_charged">Your card has been successfully charged</string>
+    <string name="go_to_first_page">Go To First Page</string>
+    <string name="clothing">Clothing</string>
+</resources>
